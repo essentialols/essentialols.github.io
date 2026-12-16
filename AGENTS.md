@@ -72,7 +72,7 @@ No Ruby version is pinned. `Gemfile` pins no gem versions; `Gemfile.lock` record
 - HTML compression is skipped in the `development` environment (`compress_html.ignore.envs`) and applied in any other, so locally served HTML is not byte-identical to production output.
 - `Gemfile.lock` is out of step with `Gemfile`: it lists `hawkins` as a dependency, which `Gemfile` does not declare. Bundler may rewrite the lockfile on `bundle install`; do not commit lockfile changes as a side effect of other work.
 - This file starts with front matter (`published: false`) so that Jekyll does not publish it. `exclude` in `_config.yml` covers `README`, `LICENSE` and `Gemfile` but has no entry for `AGENTS.md`, and Jekyll otherwise treats a root-level Markdown file as site content. Keep the front matter unless an `exclude` entry is added.
-- `files/Ingmar_Sturm_CV.pdf` is generated from a private source repository (see `.gitignore`); do not edit it here.
+- The CV PDF under `files/` is generated from a private source repository (see `.gitignore`); do not edit it here.
 - `_site/`, `.bundle/`, `vendor/`, `courses/` and `cv-source/` are ignored by Git; `courses` and `cv-source` are also excluded from the build. Do not commit them.
 - Keep `Gemfile.lock` committed.
 - `_data/ui-text.yml` is left over from the original theme. Only its `page` label is read (`_includes/seo.html`, for paginated titles), and the site has no pagination.
